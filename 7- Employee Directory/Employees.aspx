@@ -287,8 +287,14 @@
             hireDate.addEventListener("change", validateHireDate);
 
             // Validate before submitting the form.
+            // Validate whenever the form is submitted.
 
-            saveButton.addEventListener("click", function (event) {
+            form.addEventListener("submit", function (event) {
+
+                // Allow the Clear button to work without validation.
+                if (event.submitter === clearButton) {
+                    return;
+                }
 
                 const isNameValid = validateName();
                 const isEmailValid = validateEmail();
