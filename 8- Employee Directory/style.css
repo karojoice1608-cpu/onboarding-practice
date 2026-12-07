@@ -1,0 +1,204 @@
+/* General Page Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Main Container */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #1f3c88;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #1f3c88;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* Input Focus */
+input:focus {
+    outline: none;
+    border-color: #1f3c88;
+    box-shadow: 0 0 5px rgba(31, 60, 136, 0.2);
+}
+
+select:focus {
+    outline: none;
+    border-color: #1f3c88;
+    box-shadow: 0 0 5px rgba(31, 60, 136, 0.2);
+}
+
+/* Buttons */
+button,
+.btn {
+    display: inline-block;
+    background-color: #1f3c88;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+/* Button Hover */
+button:hover,
+.btn:hover {
+    background-color: #14285c;
+}
+
+/* Secondary Button */
+.btn-secondary,
+.cancel-button {
+    display: inline-block;
+    background-color: #6c757d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.btn-secondary:hover,
+.cancel-button:hover {
+    background-color: #495057;
+}
+
+/* Search Box */
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Employee Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+/* Table Header */
+th {
+    background-color: #1f3c88;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+/* Table Cells */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Alternate Row */
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Table Hover */
+tr:hover {
+    background-color: #eaf0ff;
+}
+
+/* Edit Link */
+.edit-link {
+    color: #1f3c88;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.edit-link:hover {
+    text-decoration: underline;
+}
+
+/* Delete Button */
+.delete-button {
+    background-color: #dc3545;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+.delete-button:hover {
+    background-color: #a71d2a;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+
+    .search-box input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
